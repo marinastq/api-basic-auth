@@ -1,0 +1,28 @@
+2026-02-11 10:16:33.928514-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "[*]seelct * from users"; expected "SAVEPOINT, SCRIPT, SHUTDOWN"; SQL statement:
+seelct * from users [42001-240]
+2026-02-11 21:47:22.622771-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select * from users\000d\000adelete [*]from users where username='usuario2'"; SQL statement:
+select * from users
+delete from users where username='usuario2' [42000-240]
+2026-02-11 21:48:42.142516-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select * from users\000d\000a\000d\000a[*]select * from REFRESHTOKEN"; SQL statement:
+select * from users
+
+select * from REFRESHTOKEN [42000-240]
+2026-02-11 21:48:45.752764-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select * from users\000d\000a\000d\000a[*]select * from REFRESHTOKEN \000d\000a\000d\000a\000d\000adelete from users where username='usuario2'"; SQL statement:
+select * from users
+
+select * from REFRESHTOKEN 
+
+
+delete from users where username='usuario2' [42000-240]
+2026-02-11 21:49:10.778326-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "select * from users\000d\000a\000d\000a[*]select * from REFRESHTOKEN \000d\000a\000d\000a\000d\000adelete from users where id=4"; SQL statement:
+select * from users
+
+select * from REFRESHTOKEN 
+
+
+delete from users where id=4 [42000-240]

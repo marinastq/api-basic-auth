@@ -1,8 +1,7 @@
 package br.com.marinas.basic_auth.security;
 
-import br.com.marinas.basic_auth.repository.UserRepository;
+import br.com.marinas.basic_auth.model.User;
 import br.com.marinas.basic_auth.service.UserService;
-import org.springframework.security.core.userdetails.User;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
@@ -20,12 +19,8 @@ public class UserAuthenticationService implements UserDetailsService {
     @Override
     public UserDetails loadUserByUsername(String username)
             throws UsernameNotFoundException {
-        br.com.marinas.basic_auth.model.User user = userService.findByUsername(username);
 
-        return User.builder()
-                .username(user.getUsername())
-                .password(user.getPassword()) // já criptografada
-                .roles("USER")
-                .build();
+        User user = userService.findByUsername(username);
+        return new AppUser(user);
     }
 }

@@ -44,4 +44,20 @@ public class Student {
         this.stack = stack;
         this.yearsExperience = yearsExperience;
     }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void setStack(String stack) {
+        this.stack = stack;
+    }
+
+    public void setYearsExperience(String yearsExperience) {
+        this.yearsExperience = yearsExperience;
+    }
 }
